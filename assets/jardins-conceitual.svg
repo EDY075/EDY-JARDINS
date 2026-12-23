@@ -1,0 +1,124 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 624" role="img" aria-labelledby="wjmap-title wjmap-desc">
+  <title id="wjmap-title">Jardins, São Paulo · Mapa conceitual sem escala</title>
+  <desc id="wjmap-desc">O monograma EJ indica uma posição ilustrativa do EDY JARDINS. A Avenida Paulista, a Alameda Santos, as ruas Augusta e Oscar Freire e o Parque Trianon são referências do bairro. O desenho não indica um endereço real.</desc>
+  <defs>
+    <clipPath id="wjmap-corte"><path d="M0 0H840V552H0Z"/></clipPath>
+    <pattern id="wjmap-quadra" width="165" height="97" patternUnits="userSpaceOnUse" x="54" y="81">
+      <path fill="#e5e1d4" d="M0 0H165V97H0Z"/>
+      <g fill="#d7d3c5" stroke="#cdc9ba" stroke-width="1.2">
+        <path d="M14 12H44V34H27V49H14ZM51 13H83V29H70V42H51ZM93 12H118V48H106V35H93ZM126 12H151V36H126Z"/>
+        <path d="M14 60H36V56H50V86H14ZM60 57H78V85H60ZM85 53H115V70H123V85H85ZM133 47H151V85H133Z"/>
+      </g>
+      <g stroke="#cdc9ba" fill="none" stroke-width="1">
+        <path d="M5 51H55V46H84M90 92V83M47 6V46M122 6V48H160M55 50V93M81 40V93"/>
+        <rect x="5" y="5" width="155" height="87" rx="6"/>
+      </g>
+      <path fill="#b6c098" d="M31 38H44V48H31ZM91 37H101V47H91ZM117 53H129V64H117ZM63 33H78V41H63Z"/>
+    </pattern>
+    <g id="wjmap-arvore">
+      <path fill="#344734" opacity=".18" d="M-8-4C-15 1-11 11-5 11Q3 17 9 10Q16 8 13 1Q9-9-8-4Z"/>
+      <path fill="currentColor" d="M-10-4Q-11-11-5-10Q-2-16 5-12Q12-12 11-6Q18 1 10 5Q9 12 2 10Q-6 13-9 7Q-16 4-10-4Z"/>
+      <path fill="#f6e7b1" opacity=".24" d="M-10-3Q-10-10-4-9Q0-15 6-10L0-5Q-6-5-6 2Q-10 2-10-3Z"/>
+      <path fill="none" stroke="#415939" opacity=".45" d="M-5-4L0 0L3-6M0 0L-4 4M0 0L7 4"/>
+    </g>
+    <g id="wjmap-bosque">
+      <use href="#wjmap-arvore" transform="translate(2 5) scale(.8)" color="#84966a"/>
+      <use href="#wjmap-arvore" transform="translate(20 -3) rotate(25) scale(1.2)" color="#607b54"/>
+      <use href="#wjmap-arvore" transform="translate(44 2) scale(1.1)" color="#8e9e74"/>
+      <use href="#wjmap-arvore" transform="translate(12 23) scale(1.25)" color="#9ba97f"/>
+      <use href="#wjmap-arvore" transform="translate(36 18) rotate(-30) scale(1.3)" color="#71835b"/>
+      <use href="#wjmap-arvore" transform="translate(57 19) scale(.8)" color="#a0ae83"/>
+    </g>
+    <g id="wjmap-fila">
+      <use href="#wjmap-arvore" color="#84956e"/>
+      <use href="#wjmap-arvore" transform="translate(24 2) scale(.77)" color="#9bab7b"/>
+      <use href="#wjmap-arvore" transform="translate(47 -1) scale(.89)" color="#74885b"/>
+      <use href="#wjmap-arvore" transform="translate(71 0) scale(.92)" color="#91a379"/>
+    </g>
+    <linearGradient id="wjmap-bronze" x2=".8" y2="1">
+      <stop stop-color="#89552f"/>
+      <stop offset="1" stop-color="#56381f"/>
+    </linearGradient>
+  </defs>
+  <path fill="#faf8ef" d="M0 0H840V624H0Z"/>
+  <g clip-path="url(#wjmap-corte)">
+    <g transform="rotate(13 420 312)">
+      <path fill="url(#wjmap-quadra)" d="M-100-150H1000V740H-100Z"/>
+      <path fill="#dcd9cc" d="M-100 158H124L199 245H-100ZM648 546L862 330V546Z"/>
+      <g fill="#b5c29c">
+        <path d="M-70 287H45V361H-70ZM65 196H126L192 263H65ZM660 462L709 418V462Z"/>
+        <path d="M394 193H535V261H505V228H394ZM724-10H863V51H825V10H724ZM232 482H371V545H332V507H232Z"/>
+      </g>
+      <g fill="none" stroke="#fcfaf1" stroke-width="13">
+        <path d="M54-100V710M384-100V710M549-100V710M714-100V710M879-100V710"/>
+        <path d="M-100-16H1000M-100 275H546M714 275H990M-100 372H1000M-100 566H1000"/>
+        <path d="M-50 0L219 275M490 650L952 188"/>
+      </g>
+      <g fill="#9faa84" stroke="#74885e" stroke-width="2">
+        <rect x="559" y="110" width="145" height="53" rx="9"/>
+        <rect x="559" y="201" width="145" height="161" rx="11"/>
+      </g>
+      <path fill="none" stroke="#f2ecd8" stroke-width="5" opacity=".89" d="M573 115Q674 125 611 160M692 124Q656 163 617 135M579 205Q620 241 600 290T583 356M695 208Q656 240 672 296T686 360M567 323Q619 292 698 330"/>
+      <use href="#wjmap-bosque" transform="translate(569 130) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(649 137) rotate(-9) scale(.83)"/>
+      <use href="#wjmap-bosque" transform="translate(569 212) scale(.91)"/>
+      <use href="#wjmap-bosque" transform="translate(634 216) scale(1.04)"/>
+      <use href="#wjmap-bosque" transform="translate(584 301) rotate(85) scale(.8)"/>
+      <use href="#wjmap-bosque" transform="translate(604 335) rotate(-12) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(684 302) rotate(87) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(-4 311) rotate(35)"/>
+      <use href="#wjmap-bosque" transform="translate(78 221) rotate(15)"/>
+      <use href="#wjmap-bosque" transform="translate(767 11) scale(.98)"/>
+      <use href="#wjmap-bosque" transform="translate(291 495) rotate(24)"/>
+      <g fill="none" stroke-linejoin="round">
+        <g stroke="#c8bead" stroke-width="40">
+          <path d="M219-125V690M-110 469H996M-110 178H996"/>
+        </g>
+        <g stroke="#fbf8ee" stroke-width="37">
+          <path d="M219-125V690M-110 469H996M-110 178H996"/>
+        </g>
+        <path stroke="#bbae92" stroke-width="54" d="M-110 81H996"/>
+        <path stroke="#f7f0df" stroke-width="51" d="M-110 81H996"/>
+        <path stroke="#a4a77e" stroke-width="4" d="M-110 81H197M240 81H269M570 81H706M722 81H985"/>
+      </g>
+      <g>
+        <use href="#wjmap-fila" transform="translate(257 121) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(399 121) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(736 120) scale(.9)"/>
+        <use href="#wjmap-fila" transform="translate(502 41) scale(.85)"/>
+        <use href="#wjmap-fila" transform="translate(650 40) scale(.85)"/>
+        <use href="#wjmap-fila" transform="translate(736 211) scale(.8)"/>
+        <use href="#wjmap-fila" transform="translate(185 200) rotate(90) scale(.84)"/>
+        <use href="#wjmap-fila" transform="translate(250 301) rotate(90) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(185 385) rotate(90) scale(.78)"/>
+        <use href="#wjmap-fila" transform="translate(250 386) rotate(90) scale(.78)"/>
+        <use href="#wjmap-fila" transform="translate(100 438) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(407 438) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(572 438) scale(.81)"/>
+        <use href="#wjmap-fila" transform="translate(738 430) scale(.75)"/>
+        <use href="#wjmap-fila" transform="translate(568 508) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(460 210) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(105 299) scale(.79)"/>
+      </g>
+      <g font-family="Manrope" font-size="27" font-weight="650" fill="#414639" text-anchor="middle">
+        <text x="419" y="90" font-size="29">Avenida Paulista</text>
+        <text x="393" y="187">Alameda Santos</text>
+        <text transform="translate(228 285) rotate(-90)">Rua Augusta</text>
+        <text x="295" y="478">Rua Oscar Freire</text>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="637" y="312" font-family="Manrope" font-size="27" font-weight="750" fill="#253922" stroke="#aebc97" stroke-width="6" paint-order="stroke">Parque<tspan x="637" dy="31">Trianon</tspan></text>
+      <g transform="translate(405 293)">
+        <circle r="57" fill="#70401c" opacity=".1"/>
+        <circle r="47" fill="url(#wjmap-bronze)" stroke="#fffcf2" stroke-width="6"/>
+        <g transform="translate(-27 -27) scale(.75)" fill="#fff7df">
+          <path d="M3 4H69V7Q62 7 62 12V42Q62 67 33 68Q17 68 6 59Q20 64 33 63Q53 62 53 42V12Q53 8 48 8H20V26H31Q37 26 37 19H40V37H37Q37 30 31 30H20V49H32Q42 49 44 39H47L45 53H3V50Q10 50 10 45V12Q10 7 3 7Z"/>
+        </g>
+      </g>
+      <text x="405" y="385" font-family="SerifA" font-weight="400" fill="#402e20" font-size="42" stroke="#faf8ef" stroke-width="10" stroke-linejoin="round" paint-order="stroke">EDY <tspan font-size="35" font-style="italic">JARDINS</tspan></text>
+    </g>
+  </g>
+  <path stroke="#b8ae96" stroke-width="2" d="M0 552H840M39 589H176M664 589H801"/>
+  <text x="420" y="598" font-family="Manrope" fill="#424b37" font-size="28" font-weight="650" text-anchor="middle">Mapa conceitual · Sem escala</text>
+</svg>

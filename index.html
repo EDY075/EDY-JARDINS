@@ -1,0 +1,272 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#101b29">
+<link rel="icon" type="image/svg+xml" href="assets/wedge.svg">
+<meta name="author" content="Edmilson Gomes">
+<title>EDY JARDINS — Residências em São Paulo</title>
+<meta name="description" content="Explore os 18 andares do EDY JARDINS. Conheça as plantas em 3D e visite cada ambiente neste projeto conceitual.">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="pt_BR">
+<meta property="og:title" content="EDY JARDINS — Residências em São Paulo">
+<meta property="og:description" content="Explore 18 andares, conheça os interiores em 3D e acompanhe a luz ao longo do dia.">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preload" href="assets/torre.webp" as="image">
+<link rel="stylesheet" href="site.css">
+<link rel="stylesheet" href="fachada.css">
+<link rel="stylesheet" href="elevador.css">
+<link rel="stylesheet" href="wedge.css">
+<link rel="stylesheet" href="experiencia.css">
+<link rel="stylesheet" href="visita.css">
+<script src="experiencia.js" defer></script>
+<script src="orbita.js" defer></script>
+<script src="elevador.js" defer></script>
+<script src="lente.js" defer></script>
+<script src="horario.js" defer></script>
+<script src="ceu.js" defer></script>
+<script src="luz.js" defer></script>
+<link rel="stylesheet" href="luz.css">
+<script src="site.js" defer></script>
+<script src="fachada.js" defer></script>
+</head>
+<body>
+<dialog id="opening" aria-label="Apresentação do EDY JARDINS">
+<canvas aria-hidden="true"></canvas>
+<div class="signature" tabindex="-1" autofocus><span class="openingBrand"><i class="wMark" aria-hidden="true"></i>EDY <em>JARDINS</em></span><small>Por Edmilson Gomes</small></div>
+<button id="skip">Pular abertura</button>
+</dialog>
+<header id="nav">
+<a href="#inicio" class="brand" aria-label="EDY JARDINS, início"><i class="wMark" aria-hidden="true"></i><span class="wordmark">EDY <small>JARDINS</small></span></a>
+<nav><a href="#projeto">O projeto</a><a href="#residencias">Residências</a><a href="#local">Localização</a><button type="button" role="switch" aria-checked="false" class="reduce">Reduzir movimento</button></nav>
+<button class="pill fill" aria-haspopup="dialog" title="Criar apenas um lembrete pessoal" data-visit>Planejar visita</button>
+<button aria-label="Abrir menu" class="mobile circle" id="menuBtn" aria-haspopup="dialog" aria-controls="menu"><i data-icon="menu"></i></button>
+</header>
+<main>
+<section id="inicio" aria-label="Torre interativa">
+<div id="landscape">
+<div id="scene"><img alt="Fachada do EDY JARDINS ao entardecer em São Paulo" src="assets/torre.webp" fetchpriority="high" width="1672" height="941" draggable="false"><video id="filmDay" poster="assets/jardins-estatico.webp" class="city" aria-hidden="true" muted loop playsinline preload="none" data-src="assets/jardins.mp4"></video><div id="dusk"><video id="filmNight" data-poster="assets/noite-estatico.webp" class="city" aria-hidden="true" muted loop playsinline preload="none" data-src="assets/noite.mp4"></video></div><div id="glow"></div><div id="levels"></div></div>
+</div>
+<div class="shade"></div>
+<div class="intro">
+<div class="eyebrow">Residências em São Paulo</div>
+<h1 aria-label="EDY JARDINS">EDY<br><em>JARDINS</em></h1>
+<div class="entrances"><button class="pill fill" id="pick">Escolher andar</button><button class="doorway" data-lobby>Entrar pelo térreo</button></div>
+</div>
+<div id="marker">
+<div class="thread"></div>
+<button id="peek" aria-haspopup="dialog"><span><b id="current"></b><small id="meta"></small></span><span class="consult">Ver planta</span></button>
+</div>
+<div class="switch"><button id="cinema" aria-label="Ver cena completa" title="Ver cena completa"><i data-icon="fit"></i></button>
+<button id="night">Ver à noite</button>
+<button id="pauseScene" aria-label="Pausar cenário" title="Pausar cenário"><span></span></button>
+</div>
+</section>
+<section id="projeto" class="paper">
+<div class="eyebrow">O projeto</div>
+<h2>Dezoito andares nos Jardins. <em>Uma residência por andar.</em></h2>
+<figure><img loading="lazy" decoding="async" data-src="assets/hall.webp" alt="Hall com pé-direito duplo e vista para o jardim"><button data-lobby class="pill fill">Conhecer o térreo</button></figure>
+</section>
+<section class="paper" id="residencias">
+<div class="eyebrow">Residências</div>
+<h2>Plantas de 218 a <em>256 m².</em></h2>
+<div id="types"></div>
+<div class="gallery"><button data-gallery="1"><span class="print"><img loading="lazy" decoding="async" data-src="assets/kitchen.webp" alt="Cozinha com ilha de pedra"></span><span class="legend">Cozinha</span></button><button data-gallery="2"><span class="print"><img loading="lazy" decoding="async" data-src="assets/master.webp" alt="Suíte com cabeceira de madeira"></span><span class="legend">Suíte master</span></button><button data-gallery="4"><span class="print"><img loading="lazy" decoding="async" data-src="assets/balcony.webp" alt="Varanda com mesa de jantar"></span><span class="legend">Varanda gourmet</span></button></div>
+</section>
+<section id="local" class="paper">
+<div><div class="eyebrow">Localização</div>
+<h2>Jardins, <em>São Paulo.</em></h2><p>Nas ruas arborizadas entre o Parque Trianon e a Rua Oscar Freire, o café da manhã, as galerias e o passeio de domingo ficam a uma caminhada de casa.</p>
+<button aria-haspopup="dialog" title="Criar apenas um lembrete pessoal" data-visit class="pill olive">Planejar visita</button><small class="disclaimer">Cria apenas um lembrete pessoal.</small></div>
+<div class="districtMap"><div class="mapFrame"><span id="mapArt"><svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 624" role="img" aria-labelledby="wjmap-title wjmap-desc">
+  <title id="wjmap-title">Jardins, São Paulo · Mapa conceitual sem escala</title>
+  <desc id="wjmap-desc">O monograma EJ indica uma posição ilustrativa do EDY JARDINS. A Avenida Paulista, a Alameda Santos, as ruas Augusta e Oscar Freire e o Parque Trianon são referências do bairro. O desenho não indica um endereço real.</desc>
+  <defs>
+    <clipPath id="wjmap-corte"><path d="M0 0H840V552H0Z"/></clipPath>
+    <pattern id="wjmap-quadra" width="165" height="97" patternUnits="userSpaceOnUse" x="54" y="81">
+      <path fill="#e5e1d4" d="M0 0H165V97H0Z"/>
+      <g fill="#d7d3c5" stroke="#cdc9ba" stroke-width="1.2">
+        <path d="M14 12H44V34H27V49H14ZM51 13H83V29H70V42H51ZM93 12H118V48H106V35H93ZM126 12H151V36H126Z"/>
+        <path d="M14 60H36V56H50V86H14ZM60 57H78V85H60ZM85 53H115V70H123V85H85ZM133 47H151V85H133Z"/>
+      </g>
+      <g stroke="#cdc9ba" fill="none" stroke-width="1">
+        <path d="M5 51H55V46H84M90 92V83M47 6V46M122 6V48H160M55 50V93M81 40V93"/>
+        <rect x="5" y="5" width="155" height="87" rx="6"/>
+      </g>
+      <path fill="#b6c098" d="M31 38H44V48H31ZM91 37H101V47H91ZM117 53H129V64H117ZM63 33H78V41H63Z"/>
+    </pattern>
+    <g id="wjmap-arvore">
+      <path fill="#344734" opacity=".18" d="M-8-4C-15 1-11 11-5 11Q3 17 9 10Q16 8 13 1Q9-9-8-4Z"/>
+      <path fill="currentColor" d="M-10-4Q-11-11-5-10Q-2-16 5-12Q12-12 11-6Q18 1 10 5Q9 12 2 10Q-6 13-9 7Q-16 4-10-4Z"/>
+      <path fill="#f6e7b1" opacity=".24" d="M-10-3Q-10-10-4-9Q0-15 6-10L0-5Q-6-5-6 2Q-10 2-10-3Z"/>
+      <path fill="none" stroke="#415939" opacity=".45" d="M-5-4L0 0L3-6M0 0L-4 4M0 0L7 4"/>
+    </g>
+    <g id="wjmap-bosque">
+      <use href="#wjmap-arvore" transform="translate(2 5) scale(.8)" color="#84966a"/>
+      <use href="#wjmap-arvore" transform="translate(20 -3) rotate(25) scale(1.2)" color="#607b54"/>
+      <use href="#wjmap-arvore" transform="translate(44 2) scale(1.1)" color="#8e9e74"/>
+      <use href="#wjmap-arvore" transform="translate(12 23) scale(1.25)" color="#9ba97f"/>
+      <use href="#wjmap-arvore" transform="translate(36 18) rotate(-30) scale(1.3)" color="#71835b"/>
+      <use href="#wjmap-arvore" transform="translate(57 19) scale(.8)" color="#a0ae83"/>
+    </g>
+    <g id="wjmap-fila">
+      <use href="#wjmap-arvore" color="#84956e"/>
+      <use href="#wjmap-arvore" transform="translate(24 2) scale(.77)" color="#9bab7b"/>
+      <use href="#wjmap-arvore" transform="translate(47 -1) scale(.89)" color="#74885b"/>
+      <use href="#wjmap-arvore" transform="translate(71 0) scale(.92)" color="#91a379"/>
+    </g>
+    <linearGradient id="wjmap-bronze" x2=".8" y2="1">
+      <stop stop-color="#89552f"/>
+      <stop offset="1" stop-color="#56381f"/>
+    </linearGradient>
+  </defs>
+  <path fill="#faf8ef" d="M0 0H840V624H0Z"/>
+  <g clip-path="url(#wjmap-corte)">
+    <g transform="rotate(13 420 312)">
+      <path fill="url(#wjmap-quadra)" d="M-100-150H1000V740H-100Z"/>
+      <path fill="#dcd9cc" d="M-100 158H124L199 245H-100ZM648 546L862 330V546Z"/>
+      <g fill="#b5c29c">
+        <path d="M-70 287H45V361H-70ZM65 196H126L192 263H65ZM660 462L709 418V462Z"/>
+        <path d="M394 193H535V261H505V228H394ZM724-10H863V51H825V10H724ZM232 482H371V545H332V507H232Z"/>
+      </g>
+      <g fill="none" stroke="#fcfaf1" stroke-width="13">
+        <path d="M54-100V710M384-100V710M549-100V710M714-100V710M879-100V710"/>
+        <path d="M-100-16H1000M-100 275H546M714 275H990M-100 372H1000M-100 566H1000"/>
+        <path d="M-50 0L219 275M490 650L952 188"/>
+      </g>
+      <g fill="#9faa84" stroke="#74885e" stroke-width="2">
+        <rect x="559" y="110" width="145" height="53" rx="9"/>
+        <rect x="559" y="201" width="145" height="161" rx="11"/>
+      </g>
+      <path fill="none" stroke="#f2ecd8" stroke-width="5" opacity=".89" d="M573 115Q674 125 611 160M692 124Q656 163 617 135M579 205Q620 241 600 290T583 356M695 208Q656 240 672 296T686 360M567 323Q619 292 698 330"/>
+      <use href="#wjmap-bosque" transform="translate(569 130) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(649 137) rotate(-9) scale(.83)"/>
+      <use href="#wjmap-bosque" transform="translate(569 212) scale(.91)"/>
+      <use href="#wjmap-bosque" transform="translate(634 216) scale(1.04)"/>
+      <use href="#wjmap-bosque" transform="translate(584 301) rotate(85) scale(.8)"/>
+      <use href="#wjmap-bosque" transform="translate(604 335) rotate(-12) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(684 302) rotate(87) scale(.87)"/>
+      <use href="#wjmap-bosque" transform="translate(-4 311) rotate(35)"/>
+      <use href="#wjmap-bosque" transform="translate(78 221) rotate(15)"/>
+      <use href="#wjmap-bosque" transform="translate(767 11) scale(.98)"/>
+      <use href="#wjmap-bosque" transform="translate(291 495) rotate(24)"/>
+      <g fill="none" stroke-linejoin="round">
+        <g stroke="#c8bead" stroke-width="40">
+          <path d="M219-125V690M-110 469H996M-110 178H996"/>
+        </g>
+        <g stroke="#fbf8ee" stroke-width="37">
+          <path d="M219-125V690M-110 469H996M-110 178H996"/>
+        </g>
+        <path stroke="#bbae92" stroke-width="54" d="M-110 81H996"/>
+        <path stroke="#f7f0df" stroke-width="51" d="M-110 81H996"/>
+        <path stroke="#a4a77e" stroke-width="4" d="M-110 81H197M240 81H269M570 81H706M722 81H985"/>
+      </g>
+      <g>
+        <use href="#wjmap-fila" transform="translate(257 121) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(399 121) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(736 120) scale(.9)"/>
+        <use href="#wjmap-fila" transform="translate(502 41) scale(.85)"/>
+        <use href="#wjmap-fila" transform="translate(650 40) scale(.85)"/>
+        <use href="#wjmap-fila" transform="translate(736 211) scale(.8)"/>
+        <use href="#wjmap-fila" transform="translate(185 200) rotate(90) scale(.84)"/>
+        <use href="#wjmap-fila" transform="translate(250 301) rotate(90) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(185 385) rotate(90) scale(.78)"/>
+        <use href="#wjmap-fila" transform="translate(250 386) rotate(90) scale(.78)"/>
+        <use href="#wjmap-fila" transform="translate(100 438) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(407 438) scale(.83)"/>
+        <use href="#wjmap-fila" transform="translate(572 438) scale(.81)"/>
+        <use href="#wjmap-fila" transform="translate(738 430) scale(.75)"/>
+        <use href="#wjmap-fila" transform="translate(568 508) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(460 210) scale(.86)"/>
+        <use href="#wjmap-fila" transform="translate(105 299) scale(.79)"/>
+      </g>
+      <g font-family="Manrope" font-size="27" font-weight="650" fill="#414639" text-anchor="middle">
+        <text x="419" y="90" font-size="29">Avenida Paulista</text>
+        <text x="393" y="187">Alameda Santos</text>
+        <text transform="translate(228 285) rotate(-90)">Rua Augusta</text>
+        <text x="295" y="478">Rua Oscar Freire</text>
+      </g>
+    </g>
+    <g text-anchor="middle">
+      <text x="637" y="312" font-family="Manrope" font-size="27" font-weight="750" fill="#253922" stroke="#aebc97" stroke-width="6" paint-order="stroke">Parque<tspan x="637" dy="31">Trianon</tspan></text>
+      <g transform="translate(405 293)">
+        <circle r="57" fill="#70401c" opacity=".1"/>
+        <circle r="47" fill="url(#wjmap-bronze)" stroke="#fffcf2" stroke-width="6"/>
+        <g transform="translate(-27 -27) scale(.75)" fill="#fff7df">
+          <path d="M3 4H69V7Q62 7 62 12V42Q62 67 33 68Q17 68 6 59Q20 64 33 63Q53 62 53 42V12Q53 8 48 8H20V26H31Q37 26 37 19H40V37H37Q37 30 31 30H20V49H32Q42 49 44 39H47L45 53H3V50Q10 50 10 45V12Q10 7 3 7Z"/>
+        </g>
+      </g>
+      <text x="405" y="385" font-family="SerifA" font-weight="400" fill="#402e20" font-size="42" stroke="#faf8ef" stroke-width="10" stroke-linejoin="round" paint-order="stroke">EDY <tspan font-size="35" font-style="italic">JARDINS</tspan></text>
+    </g>
+  </g>
+  <path stroke="#b8ae96" stroke-width="2" d="M0 552H840M39 589H176M664 589H801"/>
+  <text x="420" y="598" font-family="Manrope" fill="#424b37" font-size="28" font-weight="650" text-anchor="middle">Mapa conceitual · Sem escala</text>
+</svg></span><button id="mapOpen" aria-haspopup="dialog"><span class="zoomLabel">Ampliar mapa</span></button></div><p>O monograma EJ indica uma posição ilustrativa, sem endereço real.</p></div>
+</section>
+</main>
+<footer><a href="#inicio">EDY <em>JARDINS</em></a><div class="credit"><i class="wMark" aria-hidden="true"></i><span>Concepção digital de Edmilson Gomes</span></div><button id="replay">Rever abertura em 360°</button><button type="button" role="switch" aria-checked="false" class="reduce">Reduzir movimento</button><p>Projeto conceitual. Imagens, áreas e localização ilustrativas.</p></footer>
+<dialog id="menu" aria-label="Menu principal"><button data-close class="circle" aria-label="Fechar menu"><i data-icon="x"></i></button><a href="#projeto">O projeto</a><a href="#residencias">Residências</a><a href="#local">Localização</a><button type="button" role="switch" aria-checked="false" class="reduce">Reduzir movimento</button></dialog>
+<dialog id="picker" aria-labelledby="chooseTitle">
+<div class="top"><div class="eyebrow">EDY JARDINS</div><button data-close class="circle" aria-label="Fechar seleção"><i data-icon="x"></i></button></div>
+<h2 id="chooseTitle">Escolha o <em>andar.</em></h2><div id="choices"></div>
+<button class="entry" data-lobby>Térreo <span>Hall de entrada</span></button><button class="entry" id="takeLift">Elevador <span>Viajar entre andares</span></button>
+</dialog>
+<dialog id="unit" aria-label="Planta interativa do EDY JARDINS">
+<div class="unitNav"><button class="pill glass" data-close>Fachada</button><div class="lift"><button class="pill glass" id="change"><span>Trocar andar</span></button><button class="pill fill" id="liftCall">Elevador</button></div></div>
+<div id="stage">
+<div class="lightBar" id="planHours"></div>
+<div id="canvas"></div><div id="pins"></div><div id="loading">Preparando a planta…</div>
+<div id="tools"><button class="circle" aria-label="Afastar" data-adjust="out"><i data-icon="minus"></i></button><button class="circle" aria-label="Aproximar" data-adjust="in"><i data-icon="plus"></i></button><button class="circle" aria-label="Girar planta" data-adjust="spin"><i data-icon="spin"></i></button><button class="circle" aria-label="Alternar vista superior" data-adjust="top"><i data-icon="plan"></i></button><button class="circle" aria-label="Redefinir vista" data-adjust="home"><i data-icon="reset"></i></button></div>
+</div>
+<aside><div class="resBrand"><i class="wMark" aria-hidden="true"></i> EDY JARDINS</div><div class="eyebrow" id="category"></div><h2 id="apt"></h2><div class="specs"></div><p id="story"></p>
+<button id="beginWalk" class="pill fill">Percorrer em 3D <i data-icon="walk"></i></button>
+<h3 class="roomTitle">Fotos dos ambientes</h3><div id="rooms"></div><button aria-haspopup="dialog" title="Criar apenas um lembrete pessoal" data-visit class="visitLink">Planejar visita</button><small class="disclaimer">Apenas um lembrete pessoal.</small></aside>
+</dialog>
+<dialog id="tour" aria-label="Galeria dos ambientes">
+<div id="photoStage"><img id="photo" alt="" draggable="false"><canvas aria-hidden="true" id="lightPass" hidden></canvas><canvas aria-hidden="true" id="skyPass" hidden></canvas></div>
+<div class="lightBar" id="sunHours"></div>
+<div class="unitNav">
+<button class="pill glass" data-close autofocus>Voltar</button>
+<div class="photoTools">
+<button id="fitPhoto" class="circle glass" aria-label="Mostrar foto inteira" title="Foto inteira"><i data-icon="fit"></i></button>
+<button id="magnify" class="circle glass" aria-label="Ampliar detalhes" title="Ampliar detalhes"><i data-icon="zoom"></i></button>
+<button id="clearPhoto" class="circle glass" aria-label="Ocultar legendas" title="Ocultar legendas"><i data-icon="eye"></i></button>
+</div></div>
+<div class="caption">
+<div class="eyebrow" id="where"></div><div class="photoTitle"><h2 aria-live="polite"></h2><button class="pill glass" id="photoWalk" hidden>Ver em 3D</button></div>
+<p id="detail"></p><div class="tourBottom"><div id="tabs"></div>
+<div class="arrows"><button class="pill glass" id="previous" aria-label="Ambiente anterior">Anterior</button><button class="pill fill" id="next"><span>Avançar</span></button></div></div></div>
+</dialog>
+<dialog id="walk" aria-label="Passeio em primeira pessoa">
+<div id="world"></div>
+<div class="lightBar" id="walkHours"></div>
+<div class="unitNav"><button class="pill glass" data-close>Planta</button><div class="photoTools"><button class="circle glass" id="mapToggle" aria-label="Mapa do apartamento" aria-controls="map" aria-expanded="false" title="Mapa do apartamento"><i data-icon="plan"></i></button><button class="circle glass" id="howWalk" aria-label="Como navegar" title="Como navegar" aria-haspopup="dialog">?</button><button id="seeRoom" class="pill glass">Ver foto<i data-icon="photo"></i></button></div></div>
+<div id="map" hidden><img alt="Sua posição na planta"><span id="compass"></span></div>
+<div id="walkStatus" role="status">Preparando a visita…</div>
+<div class="walkBar"><div><p id="walkFloor"></p><button type="button" id="jump" aria-haspopup="dialog" aria-controls="destinations" disabled>
+ <svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>
+ <span><small>Ambientes</small><b id="currentSpace"></b></span></button>
+<p class="hint">Arraste a cena para olhar. Use o controle ou as setas para andar.</p></div>
+<button id="pad" aria-label="Arraste para caminhar ou toque para avançar"><span></span></button></div>
+</dialog>
+<dialog id="destinations" aria-labelledby="destTitle">
+ <div class="top"><div id="destFloor" class="eyebrow"></div><button class="circle" data-close aria-label="Fechar ambientes"><i data-icon="x"></i></button></div>
+ <h2 id="destTitle">Ambientes</h2>
+ <div id="spaceList"></div>
+ <p>Escolha um ambiente para ir até ele. Toque no atual para voltar à vista inicial dele.</p>
+</dialog>
+<dialog id="walkHelp" aria-labelledby="helpTitle">
+ <div class="top"><div class="eyebrow">EDY JARDINS</div><button class="circle" data-close aria-label="Fechar instruções"><i data-icon="x"></i></button></div>
+ <h2 id="helpTitle">Como navegar</h2>
+ <p><strong>Andar</strong>Arraste o controle na direção desejada ou toque no centro para dar um passo. No teclado, use as setas ou W, A, S e D.</p>
+ <p><strong>Olhar</strong>Arraste a cena com o mouse ou o dedo. Use Q e E para girar, R e F para olhar para cima ou para baixo.</p>
+ <p><strong>Explorar</strong>G abre os ambientes. M mostra o mapa. P abre a foto quando disponível. Esc volta uma tela.</p>
+ <button id="resetPose" class="pill olive">Restaurar vista do ambiente</button>
+</dialog>
+<dialog id="district" aria-label="Mapa conceitual dos Jardins"><div class="top"><strong>Jardins · Mapa conceitual</strong><button data-close class="circle" aria-label="Fechar mapa"><i data-icon="x"></i></button></div><div id="mapScroll" tabindex="0" role="region" aria-label="Mapa sem escala. Deslize para ver o entorno."></div></dialog>
+<dialog id="visit" aria-labelledby="visitTitle" aria-describedby="notice"><div class="top"><div class="eyebrow">EDY JARDINS</div><button class="circle" data-close aria-label="Fechar visita"><i data-icon="x"></i></button></div>
+<h2 id="visitTitle">Planejar <em>visita</em></h2><p id="notice"><strong>Apenas um lembrete pessoal</strong>Não há agendamento real. Nenhum dado será enviado à imobiliária.</p><p id="chosen"></p>
+<form><label>Data do lembrete<input type="date" required id="day"></label><label>Horário de Brasília<select id="hour"><option>09:00</option><option>10:00</option><option>11:00</option><option>14:00</option><option>15:00</option><option>16:00</option><option>17:00</option></select></label>
+<button class="pill olive">Baixar lembrete (.ics)</button></form>
+<p class="fine" role="status">Abra o arquivo no seu calendário para guardar o lembrete.</p></dialog>
+</body></html>

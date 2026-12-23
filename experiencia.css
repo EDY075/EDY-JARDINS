@@ -1,0 +1,105 @@
+/* Luz difusa sobre o papel. A fachada mantém o alinhamento dos andares. */
+main{position:relative;isolation:isolate;overflow:clip}
+main::before{content:"";position:fixed;inset:-10% -12%;z-index:-1;pointer-events:none;background:
+ radial-gradient(ellipse 48% 82% at 4% 76%,#99a08336,transparent),
+ radial-gradient(ellipse 52% 77% at 94% 36%,#dbb27635,transparent);
+ animation:luz 22s ease-in-out infinite alternate}
+@keyframes luz{from{transform:translate3d(-7%,-6%,0)}to{transform:translate3d(7%,7%,0)}}
+html.coverOnly main::before,html:has(dialog[open]) main::before{animation-play-state:paused}
+.paper{scroll-margin-top:28px}
+.reduce{display:inline-flex;align-items:center;gap:10px;font:600 14px/1.4 Manrope,sans-serif;min-height:44px;white-space:nowrap}
+.reduce::before{content:"";width:32px;height:18px;box-sizing:border-box;border:1px solid currentColor;border-radius:12px;background:radial-gradient(circle,currentColor 5px,transparent 6px) 1px center/14px 14px no-repeat;transition:background-position .2s}
+.reduce[aria-checked=true]::before{background-position:right 1px center;background-color:#8caa8480}
+.reduce:disabled{cursor:default}
+#nav:not(.solid) nav{text-shadow:0 1px 7px #0009}
+footer .reduce{display:flex;margin-top:8px}
+#menu .reduce{margin-left:0}
+@media(min-width:901px) and (max-width:1100px){#nav nav{gap:1.55vw;font-size:14px}#nav .reduce{font-size:13px;gap:6px}}
+/* Moldura de passe-partout em baixo relevo. */
+.gallery{gap:clamp(20px,2.6vw,56px)}
+.gallery button{min-width:0}
+.gallery .print{display:block;position:relative;border-radius:clamp(18px,1.7vw,34px);padding:clamp(7px,.68vw,13px);
+ background:linear-gradient(145deg,#fffdf5,#d1c6b3 51%,#f9f4e7);
+ box-shadow:inset 1px 1px 1px #fff,0 1px 1px #95856c,0 5px 8px -4px #44311740,0 20px 32px -15px #46372747;
+ transition:transform .46s var(--ease)}
+.gallery .print::after{content:"";position:absolute;inset:clamp(7px,.68vw,13px);border-radius:clamp(12px,1.22vw,22px);box-shadow:inset 0 2px 6px #2e211955,0 1px #fff9}
+.gallery img{margin:0;border-radius:clamp(12px,1.22vw,22px)}
+.legend{display:block;text-align:center;margin-top:21px;font:400 clamp(28px,2.3vw,51px)/1.1 SerifA,serif;letter-spacing:-.03em}
+@media(hover:hover){
+ .gallery button:hover .print,.gallery button:focus-visible .print{transform:translateY(-5px)}
+ figure img{transition:transform 1.3s var(--ease)}
+ figure:hover img{transform:scale(1.018)}
+}
+.districtMap{width:100%;min-width:0}
+#local{gap:5vw;grid-template-columns:4fr 6fr}
+#local .districtMap p{font-size:15px;margin:15px 0 0;line-height:1.5;max-width:none}
+#mapOpen{position:absolute;inset:0;width:100%;height:100%;border-radius:inherit}
+#mapOpen:focus-visible{outline-offset:-4px}
+.mapFrame{position:relative;aspect-ratio:840/624;width:100%;border-radius:18px;box-shadow:0 14px 30px -18px #332d2466;overflow:hidden}
+#mapArt,#mapArt svg{display:block;width:100%;height:auto}
+.zoomLabel{position:absolute;top:12px;right:12px;padding:9px 15px;background:#26362f;color:#fff;border-radius:40px;font-size:14px;font-weight:600}
+#district{width:min(1100px,95vw);padding:14px}
+#district .top{padding:0 4px 12px;gap:12px}
+#mapScroll{overflow:auto;max-height:calc(90dvh - 86px);border-radius:6px}
+#mapScroll #mapArt{min-width:690px}
+#notice{padding:14px 17px;background:#e6e9de;border-radius:9px;color:#2f3e30;font-size:16px;line-height:1.55}
+#notice strong{display:block;font-size:18px;margin-bottom:4px}
+#chosen{margin-top:16px}
+#visit form{margin-top:14px}
+#visit .fine{margin-top:15px}
+#visit input,#visit select{min-width:0;min-height:48px;font-size:16px}
+#visit label{min-width:0}
+.disclaimer{display:block;font-size:14px;margin-top:8px;line-height:1.5}
+#unit .disclaimer{color:#ded5c4;margin:5px 0 12px}
+#unit .specs{display:grid;grid-template-columns:1.55fr 1fr 1fr;gap:10px}
+#unit .specs span{font-size:clamp(26px,2.15vw,38px);font-weight:550}
+#unit .specs small{font-size:16px;line-height:1.65;color:#f2efe9}
+#unit #story,#rooms button,.visitLink,#beginWalk,#types button{font-size:clamp(17px,1.15vw,21px)}
+#rooms button{min-height:46px}
+#rooms button span,#category,#where,#choices h3,#pins button:is(:hover,:focus-visible):after{font-size:15px}
+#walkFloor,#tabs,#choices button{font-size:17px}
+#detail{font-size:clamp(18px,1.3vw,23px);max-width:52em}
+#jump{font-size:21px;width:min(282px,56vw)}
+.hint{font-size:16px}
+@media(max-width:900px),(max-aspect-ratio:11/10){
+ .gallery{padding:12px 5vw 18px;margin:0 -5vw;scroll-padding-left:5vw;scrollbar-width:thin}
+ .gallery button{flex-basis:min(79%,440px)}
+ #local{gap:36px}
+ #local>div:first-child p{max-width:34em}
+ #types button,#unit #story,#rooms button,#tabs,#walkFloor{font-size:16px}
+ #jump{font-size:17px}
+ .hint{max-width:58vw;font-size:14px}
+ #category,#where{font-size:14px;letter-spacing:.08em}
+ #detail{font-size:17px}
+}
+@media(max-width:500px){
+ .zoomLabel{font-size:12px;padding:6px 10px;top:6px;right:6px}
+ #unit .specs small{font-size:15px}
+ #types button{font-size:15px}
+}
+@media(max-width:700px),(max-height:600px){
+ #visit{--pad:clamp(14px,4vw,22px);padding:0 var(--pad) var(--pad)}
+ #visit .top{position:sticky;top:0;z-index:1;padding-block:10px 8px;background:var(--paper)}
+ #visit h2{margin:8px 0 16px}
+ #menu a{display:flex;align-items:center;min-height:44px}
+ #notice{padding:12px 14px}
+ #visit label{font-size:14px}
+ #visit form{gap:12px}
+ #mapScroll{overscroll-behavior:contain}
+}
+@media(max-width:380px){
+ #nav .pill{padding:0 8px}
+ #nav{gap:7px}
+}
+@media(max-height:540px) and (orientation:landscape){
+ #menu{padding:10px 22px}
+ #menu a{margin:2px 0;font-size:34px}
+ #visit form{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #visit form button{grid-column:1/-1}
+ #visit,#district,#menu{max-width:calc(100vw - max(6vw,env(safe-area-inset-left) * 2,env(safe-area-inset-right) * 2))}
+}
+html.reduced,html.reduced *,html.reduced *::before,html.reduced *::after{animation:none!important;transition:none!important;scroll-behavior:auto!important}
+.reduced .gallery button:hover .print,.reduced .gallery button:focus-visible .print,.reduced figure:hover img{transform:none}
+
+
+#pauseScene[hidden]{display:none}

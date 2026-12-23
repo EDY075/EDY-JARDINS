@@ -1,0 +1,13 @@
+# EDY JARDINS | Direção da fachada
+
+## Tomada do entardecer
+
+Use a imagem original de `assets/torre.webp` como primeiro e último quadro. A tomada é horizontal em 16:9. A direção abaixo foi enviada ao Google Flow com o modelo Omni 1.2 Flash.
+
+> A seamless, uncut, real-time motion photograph of this exact Jardins residential tower in São Paulo at dusk. A real camera mounted across the street on a solid tripod, locked lens, fixed exposure, no camera movement. Architecture stays tack sharp and completely stationary in every frame. The primary motion is the trees: a mild uneven breeze enters from frame left, stirs the outermost clusters of leaves first and travels through the crowns at slightly different times. Small twigs flex and rebound gently, isolated leaves catch warm light, trunks and heavy limbs stay still. Brief natural lulls. A single ordinary dark sedan passes left to right at street speed along the very bottom edge, entering after the start, exiting before the end, real wheels and soft shutter blur, a faint warm reflection on the asphalt. Two very small distant birds cross a short patch of open sky on the right, gliding between irregular wingbeats. Natural still evening light. Preserve the exact windows, all 18 floor slabs, tree silhouettes, building proportions, horizon and city background. No timelapse, no zoom, no artificial light trails, no pulsing lights, no graphics, text or titles. No score or speech. The street is clear again by the last frame.
+
+## Composição para o navegador
+
+A geração de quatro segundos em 360p consumiu quatro créditos. O Flow forneceu uma ampliação para 720p. Na montagem, o carro e as aves cruzam a cena em momentos distintos. A revisão das árvores usa os mesmos galhos da tomada original. A montagem anterior invertia repetidamente trechos curtos, deslocando as bases. Agora a composição offline isola o contraste da folhagem e projeta o movimento em torno de pontos de apoio fixos. A intensidade cai em direção aos troncos. Os dois lados usam fases distintas e a velocidade é contínua na volta do ciclo. A emenda ocorre em um trecho de brisa fraca. O edifício central permanece na imagem de referência para evitar que as lajes se desloquem. O tráfego reaparece na versão noturna, sem as aves.
+
+Os arquivos `assets/jardins.mp4` e `assets/noite.mp4` têm dez segundos cada, 1280 × 720, 24 quadros por segundo e nenhuma faixa de áudio. As cenas são simulações visuais. A opção de reduzir movimento no site ou no sistema interrompe os vídeos. Os arquivos terminados em `-estatico.webp` preservam a mesma vegetação na abertura estática. A reprodução usa o decodificador do navegador e dispensa cálculos de folhagem em tempo real.

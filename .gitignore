@@ -1,0 +1,17 @@
+node_modules/
+.wrangler/
+dist/
+playwright-report/
+test-results/
+.env*
+.dev.vars*
+*.log
+.DS_Store
+Thumbs.db
+# Arquivos gerados por npm run build
+/maquete.js
+/mascaras-ceu.js
+/materiais.js
+/passeio.js
+/passeio-noite.js
+/torre-textura.js

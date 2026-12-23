@@ -1,0 +1,31 @@
+{
+  "name": "edy-jardins",
+  "version": "6.0.0",
+  "private": true,
+  "description": "Experiência residencial interativa com visita 3D nos Jardins, São Paulo.",
+  "author": "Edmilson Gomes",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "maquete": "node scripts/modelo.mjs",
+    "mascaras": "node fonte-3d/ceu.cjs",
+    "dev": "wrangler dev",
+    "test": "node scripts/test.mjs",
+    "deploy": "npm run build && wrangler deploy"
+  },
+  "devDependencies": {
+    "axe-core": "4.14.1",
+    "esbuild": "0.28.2",
+    "playwright-core": "1.66.1",
+    "sharp": "0.35.6",
+    "three": "0.188.0",
+    "wrangler": "4.177.0"
+  },
+  "homepage": "https://edy-jardins.edy-scanurl-family-worker.workers.dev/",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/EDY075/EDY-JARDINS.git"
+  }
+}
