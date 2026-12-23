@@ -2,7 +2,7 @@
 
 Concepção digital de Edmilson Gomes. O monograma une o E de EDY ao J de Jardins. As iniciais compartilham a barra superior e a curva do J acompanha a base do E.
 
-Na versão offline pronta ou após a [compilação do repositório](README.md#como-executar), abra `index.html` no Chrome ou Edge. Se recebeu o ZIP, extraia a pasta inteira antes de abrir. O site funciona sem conexão. Nenhuma instalação é necessária para visitar o projeto.
+Na versão offline pronta ou após a [compilação do repositório](desenvolvimento.md#como-executar), abra `index.html` no Chrome ou Edge. Se recebeu o ZIP, extraia a pasta inteira antes de abrir. O site funciona sem conexão. Nenhuma instalação é necessária para visitar o projeto.
 
 ## Como explorar
 
@@ -50,6 +50,6 @@ No Chrome, os 18 andares foram testados em 1440 × 900 e 390 × 844 com toque em
 - `ceu.js` desenha a atmosfera e o sol sobre as áreas visíveis definidas por `mascaras-ceu.js`. Essas máscaras já estão incluídas e dispensam instalação. Para recalculá-las após uma mudança de fotografia, revise a geometria e os limites de cor em `fonte-3d/ceu.cjs`, disponibilize o pacote de desenvolvimento `sharp` (versão usada 0.35.6) e execute `node fonte-3d/ceu.cjs` na pasta do site.
 - `lente.js` controla os gestos na galeria. `horario.js` sincroniza os controles de `luz.css`. `luz.js` define as zonas de luz nas fotos e `fonte-3d/horario.js` atualiza as luzes e as sombras do modelo. `visita.css` define os controles do passeio. Em `fonte-3d`, `model.js` define a geometria e os materiais, `viewer.js` gerencia a planta, `revestimentos.js` controla os materiais e `oclusao.js` pré-calcula a sombra de contato do passeio, `walk.js` controla a iluminação e a circulação. Execute `npm ci` e `npm run build` na raiz do projeto para atualizar a versão local e gerar a pasta de publicação.
 - Se mudar as posições dos ambientes, atualize também as imagens estáticas de 1000 × 680 em `assets/plantas` e a matriz `planPoints` em `site.js`.
-- As licenças das fontes e do Three.js estão em `licencas`. Veja também a [origem dos materiais](licencas/materiais.md).
+- As licenças das fontes e do Three.js estão em `licencas`. Veja também a [origem dos materiais](../../licencas/materiais.md).
 
 Para hospedagem estática, publique somente o conteúdo de `dist/`. Consulte o [roteiro de melhorias por andar](roteiro-de-melhorias.md) para o histórico de decisões.
